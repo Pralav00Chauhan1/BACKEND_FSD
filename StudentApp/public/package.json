@@ -1,0 +1,26 @@
+{
+  "name": "backend-fsd-3rd-sem",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pralav00Chauhan1/BACKEND_FSD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Pralav00Chauhan1/BACKEND_FSD/issues"
+  },
+  "homepage": "https://github.com/Pralav00Chauhan1/BACKEND_FSD#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4"
+  }
+}
